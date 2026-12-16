@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>berukichi — Works</title>
-<meta name="description" content="Things made by berukichi: Taskbar Shiba, a pixel-art dog for the Windows taskbar; TrayAudioMixer, a volume mixer for the Windows tray; QuickSlot, a launcher that puts your folders on the Windows taskbar; Comp Calibrator, which works out microphone compressor settings from your voice; and M3 Route Map, a route planner for the M3 music fair.">
+<meta name="description" content="Things made by berukichi: Taskbar Shiba, a pixel-art dog for the Windows taskbar; TrayAudioMixer, a volume mixer for the Windows tray; QuickSlot, a launcher that puts your folders on the Windows taskbar; Comp Calibrator, which works out microphone compressor settings from your voice; Kotoha, which puts the clock, the weather and your PC's usage on the Windows 11 taskbar; and M3 Route Map, a route planner for the M3 music fair.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -173,6 +173,8 @@ body.v-b { --bg: #eceae5; --card: #fff; --ink: #141414; --muted: #6b6b6b; --line
 .v-b .tam .btn.primary { background: #19e6f0; color: #071a1c; }
 .v-b .qs { background: #241f45; }
 .v-b .qs .btn.primary { background: #ffa500; color: #1f1400; }
+.v-b .kt { background: #10261a; }
+.v-b .kt .btn.primary { background: #5fd38a; color: #08180f; }
 .v-b .cc { background: #0b0c0e; }
 .v-b .cc .btn.primary { background: #c6f432; color: #0b0c0e; }
 .v-b .tam img { width: 100%; height: auto; border-radius: 16px; }
@@ -241,6 +243,7 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
     <p><a href="https://apps.microsoft.com/detail/9NHTXQPV81WW">Taskbar Shiba</a> — a pixel-art Shiba Inu for the Windows taskbar.</p>
     <p><a href="https://apps.microsoft.com/detail/9P7BZ1S4F7DQ">TrayAudioMixer</a> — every output device's volume, from the Windows tray.</p>
     <p><a href="https://apps.microsoft.com/detail/9NSWWCRWWSGF">QuickSlot</a> — your folders and apps, on the Windows taskbar.</p>
+    <p><a href="https://berukichi.github.io/Kotoha-site/">Kotoha</a> — the clock, the weather and your PC's usage, on the Windows 11 taskbar.</p>
     <p><a href="https://berukichi.github.io/m3-2026-autumn-route-map/">M3 Route Map</a> — a route planner for the M3 music fair.</p>
     <p><a href="https://github.com/berukichi/CompCalibrator">Comp Calibrator</a> — microphone compressor settings, worked out from your voice.</p>
   </div>
@@ -274,13 +277,13 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
       <h1 class="split" data-split>Small things, <em>made</em> with care.</h1>
       <div class="stamp" data-reveal style="--d:1.1s">Free<br>to use</div>
       <div class="deck">
-        <div data-reveal style="--d:.9s"><b>In this issue</b>A dog that lives on your taskbar, a mixer for every speaker you own, a compressor tuner for your voice, a place for folders on your taskbar, and a map for a day at a music fair.</div>
+        <div data-reveal style="--d:.9s"><b>In this issue</b>A dog that lives on your taskbar, a mixer for every speaker you own, a compressor tuner for your voice, a place for folders on your taskbar, the weather and your PC at a glance in the taskbar's empty space, and a map for a day at a music fair.</div>
         <div data-reveal style="--d:1s"><b>Made for</b>Windows desktops and phones in a crowded hall.</div>
         <div data-reveal style="--d:1.1s"><b>Price</b>Nothing. No ads, no sign-up.</div>
       </div>
     </section>
     <div class="marquee" aria-hidden="true"><div class="track">
-      <span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span><span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span>
+      <span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>Kotoha</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span><span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>Kotoha</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span>
     </div></div>
     <main id="works">
       <article class="feature">
@@ -352,6 +355,20 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
           <figcaption data-reveal style="--d:.3s">A folder opened as a menu, and the strip on the taskbar.</figcaption>
         </figure>
       </article>
+      <article class="feature flip">
+        <div>
+          <span class="bignum">06</span>
+          <span class="kicker" data-reveal>Windows app · 2026</span>
+          <h2 class="split" data-split>Kotoha</h2>
+          <p data-reveal style="--d:.2s">The clock, a week's calendar, the weather, your CPU, GPU and NPU usage and the song that's playing, in small displays in the empty part of the Windows 11 taskbar. Click one for the full view, or open Canopy to see every module side by side. Weather and earthquake reports come straight from the Japan Meteorological Agency.</p>
+          <div class="tags" data-reveal style="--d:.3s"><span>C#</span><span>WinUI 3</span><span>Windows 11</span><span>Free</span></div>
+          <div class="cta" data-reveal style="--d:.4s"><a href="https://berukichi.github.io/Kotoha-site/">Website</a></div>
+        </div>
+        <figure>
+          <div class="screen" data-wipe style="width:100%"><img src="assets/kotoha.jpg" alt="Kotoha: the taskbar with its small displays, Canopy with the modules side by side, the nixie-tube look, and the weather and HW monitor views" width="1160" height="520"></div>
+          <figcaption data-reveal style="--d:.3s">The taskbar, Canopy, the nixie-tube look, and the weather and HW monitor views.</figcaption>
+        </figure>
+      </article>
     </main>
     <footer><span>© 2026 berukichi</span><a href="https://github.com/berukichi">github.com/berukichi</a></footer>
   </div>
@@ -367,7 +384,7 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
       </section>
       <aside class="card count" data-reveal style="--d:.1s">
         <small>Selected works</small>
-        <div class="big" data-count="5" data-pad="2">00</div>
+        <div class="big" data-count="6" data-pad="2">00</div>
         <small><a href="https://github.com/berukichi">github.com/berukichi</a></small>
       </aside>
       <figure class="card shot" data-reveal style="--d:.15s"><div data-scenes></div></figure>
@@ -438,6 +455,18 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
         </div>
         <img src="assets/quickslot.jpg" alt="QuickSlot: a folder's contents opened as a menu from a desktop panel, and folders lined up next to the Start button on the taskbar" width="1160" height="520">
       </section>
+      <section class="card tam kt" data-reveal style="--d:.1s">
+        <div>
+          <span class="label">Windows app · 2026</span>
+          <h2>Kotoha</h2>
+          <p>The clock, the weather, your PC's usage and what's playing, in the empty part of the Windows 11 taskbar. Open Canopy to see them all side by side.</p>
+          <div class="chips"><span>C#</span><span>WinUI 3</span><span>Windows 11</span><span>Free</span></div>
+          <div class="btns">
+            <a class="btn primary" href="https://berukichi.github.io/Kotoha-site/">Website</a>
+          </div>
+        </div>
+        <img src="assets/kotoha.jpg" alt="Kotoha: the taskbar with its small displays, Canopy with the modules side by side, the nixie-tube look, and the weather and HW monitor views" width="1160" height="520">
+      </section>
     </div>
     <footer><span>© 2026 berukichi</span><a href="https://github.com/berukichi">GitHub</a></footer>
   </div>
@@ -446,7 +475,7 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
 <!-- C: index -->
 <template id="v-c">
   <div class="wrap">
-    <div class="bar"><b>berukichi</b><span class="live">5 projects / live</span><span><button data-shuffle>Shuffle ↻</button> &nbsp;/&nbsp; <a href="https://github.com/berukichi">GitHub ↗</a></span></div>
+    <div class="bar"><b>berukichi</b><span class="live">6 projects / live</span><span><button data-shuffle>Shuffle ↻</button> &nbsp;/&nbsp; <a href="https://github.com/berukichi">GitHub ↗</a></span></div>
     <h1><span class="split" data-split="chars">Works</span><span class="acc">.</span><span class="caret"></span></h1>
     <div class="sub" data-reveal style="--d:.6s"><span>Index of public projects</span><span>Desktop · Web</span><span>2026 —</span></div>
     <main class="index">
@@ -529,6 +558,21 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
           </div>
         </div>
         <figure class="media" data-reveal style="--d:.3s"><span class="tag">Screenshot</span><div class="screen" data-wipe style="--d:.5s"><img src="assets/quickslot.jpg" alt="QuickSlot: a folder's contents opened as a menu from a desktop panel, and folders lined up next to the Start button on the taskbar" width="1160" height="520"></div></figure>
+      </article>
+      <article class="row" data-line>
+        <div class="id" data-reveal>[06]</div>
+        <div data-reveal style="--d:.1s">
+          <h2>Kotoha</h2>
+          <div class="kind">Windows app — 2026</div>
+          <dl><dt>Stack</dt><dd>C# / WinUI 3</dd><dt>Price</dt><dd>Free, no ads</dd><dt>Network</dt><dd>Public data only</dd></dl>
+        </div>
+        <div data-reveal style="--d:.2s">
+          <p>Small displays in the empty part of the Windows 11 taskbar: the clock, a week's calendar, the weather from the Japan Meteorological Agency, CPU, GPU and NPU usage without extra drivers, and the song that's playing. Click one for the full view, or open Canopy for all of them side by side.</p>
+          <div class="links">
+            <a href="https://berukichi.github.io/Kotoha-site/">Website</a>
+          </div>
+        </div>
+        <figure class="media" data-reveal style="--d:.3s"><span class="tag">Screenshot</span><div class="screen" data-wipe style="--d:.5s"><img src="assets/kotoha.jpg" alt="Kotoha: the taskbar with its small displays, Canopy with the modules side by side, the nixie-tube look, and the weather and HW monitor views" width="1160" height="520"></div></figure>
       </article>
     </main>
     <footer><span>© 2026 berukichi</span><a href="https://github.com/berukichi">github.com/berukichi</a></footer>
