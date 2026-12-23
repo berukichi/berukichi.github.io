@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>berukichi — Works</title>
-<meta name="description" content="Things made by berukichi: Taskbar Shiba, a pixel-art dog for the Windows taskbar; TrayAudioMixer, a volume mixer for the Windows tray; QuickSlot, a launcher that puts your folders on the Windows taskbar; Comp Calibrator, which works out microphone compressor settings from your voice; Kotoha, which puts the clock, the weather and your PC's usage on the Windows 11 taskbar; Mosaica, which plays many videos at once in a grid; and M3 Route Map, a route planner for the M3 music fair.">
+<meta name="description" content="Things made by berukichi: Taskbar Shiba, a pixel-art dog for the Windows taskbar; TrayAudioMixer, a volume mixer for the Windows tray; QuickSlot, a launcher that puts your folders on the Windows taskbar; Comp Calibrator, which works out microphone compressor settings from your voice; Kotoha, which puts the clock, the weather and your PC's usage on the Windows 11 taskbar; Mosaica, which plays many videos at once in a grid; Claude Usage Meter, which shows Claude usage on the Windows 11 taskbar; and M3 Route Map, a route planner for the M3 music fair.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -179,6 +179,8 @@ body.v-b { --bg: #eceae5; --card: #fff; --ink: #141414; --muted: #6b6b6b; --line
 .v-b .ms .btn.primary { background: #c6f432; color: #141a02; }
 .v-b .cc { background: #0b0c0e; }
 .v-b .cc .btn.primary { background: #c6f432; color: #0b0c0e; }
+.v-b .cum { background: #1c1714; }
+.v-b .cum .btn.primary { background: #e88852; color: #1c0d04; }
 .v-b .tam img { width: 100%; height: auto; border-radius: 16px; }
 .v-b footer { display: flex; justify-content: space-between; padding: 24px 8px 8px; font-size: 13px; color: var(--muted); }
 .v-b footer a { color: inherit; }
@@ -249,6 +251,7 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
     <p><a href="https://apps.microsoft.com/detail/9N8VHJFPNDD7">Mosaica</a> — many videos at once, in a grid on one screen.</p>
     <p><a href="https://berukichi.github.io/m3-2026-autumn-route-map/">M3 Route Map</a> — a route planner for the M3 music fair.</p>
     <p><a href="https://github.com/berukichi/CompCalibrator">Comp Calibrator</a> — microphone compressor settings, worked out from your voice.</p>
+    <p><a href="https://github.com/berukichi/ClaudeUsageMeter">Claude Usage Meter</a> — your Claude usage, on the Windows 11 taskbar.</p>
   </div>
 </noscript>
 
@@ -280,13 +283,13 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
       <h1 class="split" data-split>Small things, <em>made</em> with care.</h1>
       <div class="stamp" data-reveal style="--d:1.1s">Free<br>to use</div>
       <div class="deck">
-        <div data-reveal style="--d:.9s"><b>In this issue</b>A dog that lives on your taskbar, a mixer for every speaker you own, a compressor tuner for your voice, a place for folders on your taskbar, the weather and your PC at a glance in the taskbar's empty space, a wall of videos playing at once, and a map for a day at a music fair.</div>
+        <div data-reveal style="--d:.9s"><b>In this issue</b>A dog that lives on your taskbar, a mixer for every speaker you own, a compressor tuner for your voice, a place for folders on your taskbar, the weather and your PC at a glance in the taskbar's empty space, a wall of videos playing at once, your Claude usage at the edge of the taskbar, and a map for a day at a music fair.</div>
         <div data-reveal style="--d:1s"><b>Made for</b>Windows desktops and phones in a crowded hall.</div>
         <div data-reveal style="--d:1.1s"><b>Price</b>Nothing. No ads, no sign-up.</div>
       </div>
     </section>
     <div class="marquee" aria-hidden="true"><div class="track">
-      <span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>Kotoha</span><span>Mosaica</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span><span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>Kotoha</span><span>Mosaica</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span>
+      <span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>Kotoha</span><span>Mosaica</span><span>Claude Usage Meter</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span><span>Taskbar Shiba</span><span>TrayAudioMixer</span><span>Comp Calibrator</span><span>QuickSlot</span><span>Kotoha</span><span>Mosaica</span><span>Claude Usage Meter</span><span>M3 Route Map</span><span>Pixel art</span><span>Every speaker, one row</span>
     </div></div>
     <main id="works">
       <article class="feature">
@@ -386,6 +389,20 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
           <figcaption data-reveal style="--d:.3s">Twenty videos at once, in a 4 × 5 grid.</figcaption>
         </figure>
       </article>
+      <article class="feature flip">
+        <div>
+          <span class="bignum">08</span>
+          <span class="kicker" data-reveal>Windows app · 2026</span>
+          <h2 class="split" data-split>Claude Usage Meter</h2>
+          <p data-reveal style="--d:.2s">Your Claude usage, on the Windows 11 taskbar. The current session and the week sit next to the icons; hover for every limit, the time until each one resets, and the credit left. A small personal tool, not made by Anthropic: it reads the usage page you see on claude.ai.</p>
+          <div class="tags" data-reveal style="--d:.3s"><span>C#</span><span>WinUI 3</span><span>WebView2</span><span>Free</span></div>
+          <div class="cta" data-reveal style="--d:.4s"><a href="https://github.com/berukichi/ClaudeUsageMeter/releases/latest/download/ClaudeUsageMeter-win-x64.zip">Download for Windows</a><a class="ghost" href="https://github.com/berukichi/ClaudeUsageMeter">Source</a></div>
+        </div>
+        <figure>
+          <div class="screen" data-wipe style="width:100%"><img src="assets/claudeusagemeter.jpg" alt="Claude Usage Meter: the session and weekly usage on the taskbar, with every item listed on hover (drawing)" width="1160" height="436"></div>
+          <figcaption data-reveal style="--d:.3s">The session and the week on the taskbar, and everything on hover.</figcaption>
+        </figure>
+      </article>
     </main>
     <footer><span>© 2026 berukichi</span><a href="https://github.com/berukichi">github.com/berukichi</a></footer>
   </div>
@@ -401,7 +418,7 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
       </section>
       <aside class="card count" data-reveal style="--d:.1s">
         <small>Selected works</small>
-        <div class="big" data-count="7" data-pad="2">00</div>
+        <div class="big" data-count="8" data-pad="2">00</div>
         <small><a href="https://github.com/berukichi">github.com/berukichi</a></small>
       </aside>
       <figure class="card shot" data-reveal style="--d:.15s"><div data-scenes></div></figure>
@@ -498,6 +515,19 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
         </div>
         <img src="assets/mosaica.jpg" alt="Mosaica: twenty videos playing at once in a 4 × 5 grid" width="1160" height="520">
       </section>
+      <section class="card tam cum" data-reveal style="--d:.1s">
+        <div>
+          <span class="label">Windows app · 2026</span>
+          <h2>Claude Usage Meter</h2>
+          <p>Your Claude usage on the Windows 11 taskbar: the session and the week at a glance, every limit and credit on hover. Personal and unofficial.</p>
+          <div class="chips"><span>C#</span><span>WinUI 3</span><span>WebView2</span><span>Free</span></div>
+          <div class="btns">
+            <a class="btn primary" href="https://github.com/berukichi/ClaudeUsageMeter/releases/latest/download/ClaudeUsageMeter-win-x64.zip">Download</a>
+            <a class="btn" href="https://github.com/berukichi/ClaudeUsageMeter">Source on GitHub</a>
+          </div>
+        </div>
+        <img src="assets/claudeusagemeter.jpg" alt="Claude Usage Meter: the session and weekly usage on the taskbar, with every item listed on hover (drawing)" width="1160" height="436">
+      </section>
     </div>    <footer><span>© 2026 berukichi</span><a href="https://github.com/berukichi">GitHub</a></footer>
   </div>
 </template>
@@ -505,7 +535,7 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
 <!-- C: index -->
 <template id="v-c">
   <div class="wrap">
-    <div class="bar"><b>berukichi</b><span class="live">7 projects / live</span><span><button data-shuffle>Shuffle ↻</button> &nbsp;/&nbsp; <a href="https://github.com/berukichi">GitHub ↗</a></span></div>
+    <div class="bar"><b>berukichi</b><span class="live">8 projects / live</span><span><button data-shuffle>Shuffle ↻</button> &nbsp;/&nbsp; <a href="https://github.com/berukichi">GitHub ↗</a></span></div>
     <h1><span class="split" data-split="chars">Works</span><span class="acc">.</span><span class="caret"></span></h1>
     <div class="sub" data-reveal style="--d:.6s"><span>Index of public projects</span><span>Desktop · Web</span><span>2026 —</span></div>
     <main class="index">
@@ -620,6 +650,23 @@ body.v-c { --bg: #0b0c0e; --panel: #111316; --ink: #e8e9eb; --muted: #7d828a; --
           </div>
         </div>
         <figure class="media" data-reveal style="--d:.3s"><span class="tag">Screenshot</span><div class="screen" data-wipe style="--d:.5s"><img src="assets/mosaica.jpg" alt="Mosaica: twenty videos playing at once in a 4 × 5 grid" width="1160" height="520"></div></figure>
+      </article>
+      <article class="row" data-line>
+        <div class="id" data-reveal>[08]</div>
+        <div data-reveal style="--d:.1s">
+          <h2>Claude Usage Meter</h2>
+          <div class="kind">Windows app — 2026</div>
+          <dl><dt>Stack</dt><dd>C# / WinUI 3 / WebView2</dd><dt>Price</dt><dd>Free, no ads</dd><dt>Network</dt><dd>claude.ai only</dd></dl>
+        </div>
+        <div data-reveal style="--d:.2s">
+          <p>Your Claude usage on the Windows 11 taskbar. The current session and the week show by default; the Claude Duet credit, the usage credit balance and extra usage can be shown instead, and hovering lists them all with the time until each limit resets. It reads the claude.ai usage page you sign in to, in a hidden WebView2. A personal tool, not made by or affiliated with Anthropic.</p>
+          <div class="links">
+            <a href="https://github.com/berukichi/ClaudeUsageMeter/releases/latest/download/ClaudeUsageMeter-win-x64.zip">Download (x64)</a>
+            <a href="https://github.com/berukichi/ClaudeUsageMeter/releases/latest">All downloads</a>
+            <a href="https://github.com/berukichi/ClaudeUsageMeter">Source</a>
+          </div>
+        </div>
+        <figure class="media" data-reveal style="--d:.3s"><span class="tag">Drawing</span><div class="screen" data-wipe style="--d:.5s"><img src="assets/claudeusagemeter.jpg" alt="Claude Usage Meter: the session and weekly usage on the taskbar, with every item listed on hover (drawing)" width="1160" height="436"></div></figure>
       </article>
     </main>
     <footer><span>© 2026 berukichi</span><a href="https://github.com/berukichi">github.com/berukichi</a></footer>
