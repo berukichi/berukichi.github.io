@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>XStay</title>
+<meta name="description" content="X(旧Twitter)で新着ポストが読み込まれても、読んでいる位置を保つ Chrome 拡張機能。">
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+JP:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header"><div class="inner">
+  <a class="brand" href="./"><img src="assets/icon.png" alt="">XStay</a>
+  <nav><a href="./" aria-current="page">紹介</a><a href="privacy.html">プライバシーポリシー</a><a href="../">berukichi の作品</a></nav>
+</div></header>
+
+<main>
+<div class="hero">
+  <img src="assets/icon.png" alt="XStay のアイコン">
+  <div>
+    <h1>XStay</h1>
+    <p class="lead">新着ポストが読み込まれても、読んでいる位置がずれません。</p>
+    <!-- ストアで公開されたら、この 1 行を消して「入手方法」のボタンを出す -->
+    <p class="status">Chrome ウェブストアに申請準備中</p>
+  </div>
+</div>
+
+<div class="gallery">
+  <figure class="wide"><a href="assets/shots/01-keep-position.png"><img src="assets/shots/01-keep-position.png" alt="新着が読み込まれたあと、左は表示がずれ、右の XStay は同じポストのまま" width="1280" height="800"></a><figcaption>新着が来ても、見ていたポストのまま（左がふだん、右が XStay）</figcaption></figure>
+  <figure><a href="assets/shots/02-resume.png"><img src="assets/shots/02-resume.png" alt="X を開くと出る「前回の位置から再開」パネル" width="1280" height="800" loading="lazy"></a><figcaption>次に開いたとき、前回の位置から再開</figcaption></figure>
+  <figure><a href="assets/shots/03-drawer-unread.png"><img src="assets/shots/03-drawer-unread.png" alt="左メニューを隠した画面と、アイコンの未読数" width="1280" height="800" loading="lazy"></a><figcaption>左メニューを隠して、未読数はアイコンに</figcaption></figure>
+  <figure><a href="assets/shots/04-settings.png"><img src="assets/shots/04-settings.png" alt="XStay の設定画面" width="1280" height="800" loading="lazy"></a><figcaption>機能ごとにオン・オフ</figcaption></figure>
+</div>
+
+<h2>主な機能</h2>
+<div class="features">
+  <div><h3>位置を保つ</h3><p>新着は上に積まれ、今のポストはそのまま。戻る・再読み込みでも元の位置へ。</p></div>
+  <div><h3>前回の続きから</h3><p>ブラウザを開き直しても、最大 24 時間前まで戻って再開。</p></div>
+  <div><h3>未読数</h3><p>見ている位置より上のポストの数を、アイコンに表示。</p></div>
+  <div><h3>すっきり表示</h3><p>左メニューを隠すドロワー、起動時に開くタブ、ダークブルーの背景。</p></div>
+</div>
+
+<h2>入手方法</h2>
+<p>無料、広告なし。Chrome ウェブストアで公開したら、ここに案内を載せます。</p>
+<!-- 公開後: <p><a class="store" href="（ストアのアドレス）">Chrome ウェブストアで入手</a></p> -->
+
+<h2>プライバシー</h2>
+<p>使う権限は保存（storage）だけです。情報を外部へ送らず、x.com・twitter.com 以外のサイトでは動きません。詳しくは<a href="privacy.html">プライバシーポリシー</a>（<a href="privacy-en.html">English</a>）をご覧ください。</p>
+
+<h2 id="contact">お問い合わせ</h2>
+<p><a href="https://github.com/berukichi/berukichi.github.io/issues">GitHub の Issues</a> へどうぞ。</p>
+<p class="date">XStay は個人が開発した非公式の拡張機能で、X Corp. とは関係ありません。</p>
+
+<section lang="en">
+<h2 id="en">English</h2>
+<p>XStay is a Chrome extension for X (formerly Twitter) that keeps your place when new posts load. New posts stack up above the one you are reading. It can also bring you back to where you left off (up to 24 hours), show the number of unread posts on its icon, and tuck the left menu into a drawer. It uses only the storage permission and sends nothing anywhere (<a href="privacy-en.html">privacy policy</a>). Free, no ads. Being prepared for the Chrome Web Store.</p>
+<p>An unofficial extension made by an individual, not affiliated with X Corp.</p>
+</section>
+</main>
+
+<footer class="site-footer"><div class="inner">
+  <span>© 2026 berukichi</span>
+  <a href="privacy.html">プライバシーポリシー</a>
+  <a href="../">berukichi の作品</a>
+  <a href="https://github.com/berukichi/berukichi.github.io/issues">お問い合わせ</a>
+</div></footer>
+<script src="assets/lightbox.js" defer></script>
+</body>
+</html>
